@@ -1,0 +1,15 @@
+id,task,input,correct_answer,source_page,notes
+1,acronym,"The AoN according authority may approve higher or lower threshold of IC than that stipulated for various categories.",AoN = Acceptance of Necessity,17,glossary p. 334
+2,acronym,"In cases where no FET is to be conducted, ATP will be finalised at the CNC stage.",CNC = Contract Negotiation Committee,50,glossary p. 334; spelled out p. 33
+3,acronym,"An Indian Vendor participating in this category would be required to meet minimum 30% IC.",IC = Indigenous Content,15,spelled out p. 13; glossary p. 334
+4,acronym,"This would be submitted in a separate envelope clearly marked as 'IP and IPBG'.",IP = Integrity Pact (IPBG = Integrity Pact Bank Guarantee),194,glossary p. 335; not Intellectual Property here
+5,acronym,"TAC will make its recommendations based on viability of the proposal, the technology implications, options for availability of the technology, range and depth of acquisition indicated, absorption capability in the country, status of IP before, on and after acquisition and a fair assessment of the cost of technology.",IP = Intellectual Property,144,"Not spelled out on this page; judged from context (technology acquisition). Intellectual Property (IP) Rights spelled out on p. 24. Ambiguous with Integrity Pact (glossary)."
+6,acronym,"In certain cases, the DAC may consider partial or full waiver of the Offsets clause.",DAC = Defence Acquisition Council,15,glossary p. 334
+7,acronym,"The details of the IEMs will be intimated in the RFP.",RFP = Request for Proposal,19,glossary p. 335
+8,acronym,"(e) Solicitation of offers. (f) TEC. (g) CNC. (h) Approval by CFA.",TEC = Technical Evaluation Committee,46,spelled out p. 14; glossary p. 335
+9,acronym,"participation of private Indian firms along with foreign OEM in 'Make in India'",OEM = Original Equipment Manufacturer,15,glossary p. 335
+10,acronym,"if the material is not being manufactured in the country, ToT for manufacture of materials may be sought",ToT = Transfer of Technology,20,glossary p. 335
+11,acronym,"(m) Option Clause. (n) AMC Service.",AMC = Annual Maintenance Contract,96,glossary p. 334
+12,acronym,"with reference to the QRs as given at Appendix A to Schedule I",QR = Qualitative Requirements (Services Qualitative Requirements),56,SQR spelled out pp. 33 and 38
+13,acronym,"GST invoice (with QR code, when made applicable)",QR code = a barcode (not the defence term),277,ambiguous case: civilian meaning
+14,acronym,"for the purpose of L1 determination, remains as it is",L1 = lowest bidder,40,defined p. 44 (first lowest bidder)
