@@ -1,15 +1,34 @@
-id,task,input,correct_answer,source_page,notes
-1,acronym,"The AoN according authority may approve higher or lower threshold of IC than that stipulated for various categories.",AoN = Acceptance of Necessity,17,glossary p. 334
-2,acronym,"In cases where no FET is to be conducted, ATP will be finalised at the CNC stage.",CNC = Contract Negotiation Committee,50,glossary p. 334; spelled out p. 33
-3,acronym,"An Indian Vendor participating in this category would be required to meet minimum 30% IC.",IC = Indigenous Content,15,spelled out p. 13; glossary p. 334
-4,acronym,"This would be submitted in a separate envelope clearly marked as 'IP and IPBG'.",IP = Integrity Pact (IPBG = Integrity Pact Bank Guarantee),194,glossary p. 335; not Intellectual Property here
-5,acronym,"TAC will make its recommendations based on viability of the proposal, the technology implications, options for availability of the technology, range and depth of acquisition indicated, absorption capability in the country, status of IP before, on and after acquisition and a fair assessment of the cost of technology.",IP = Intellectual Property,144,"Not spelled out on this page; judged from context (technology acquisition). Intellectual Property (IP) Rights spelled out on p. 24. Ambiguous with Integrity Pact (glossary)."
-6,acronym,"In certain cases, the DAC may consider partial or full waiver of the Offsets clause.",DAC = Defence Acquisition Council,15,glossary p. 334
-7,acronym,"The details of the IEMs will be intimated in the RFP.",RFP = Request for Proposal,19,glossary p. 335
-8,acronym,"(e) Solicitation of offers. (f) TEC. (g) CNC. (h) Approval by CFA.",TEC = Technical Evaluation Committee,46,spelled out p. 14; glossary p. 335
-9,acronym,"participation of private Indian firms along with foreign OEM in 'Make in India'",OEM = Original Equipment Manufacturer,15,glossary p. 335
-10,acronym,"if the material is not being manufactured in the country, ToT for manufacture of materials may be sought",ToT = Transfer of Technology,20,glossary p. 335
-11,acronym,"(m) Option Clause. (n) AMC Service.",AMC = Annual Maintenance Contract,96,glossary p. 334
-12,acronym,"with reference to the QRs as given at Appendix A to Schedule I",QR = Qualitative Requirements (Services Qualitative Requirements),56,SQR spelled out pp. 33 and 38
-13,acronym,"GST invoice (with QR code, when made applicable)",QR code = a barcode (not the defence term),277,ambiguous case: civilian meaning
-14,acronym,"for the purpose of L1 determination, remains as it is",L1 = lowest bidder,40,defined p. 44 (first lowest bidder)
+id,task,input,term,correct_answer,source_page
+1,acronym,"The AoN according authority may approve higher or lower threshold of IC than that stipulated for various categories.",AoN,Acceptance of Necessity,17,glossary p. 334
+2,acronym,"In cases where no FET is to be conducted, ATP will be finalised at the CNC stage.",CNC,Contract Negotiation Committee,50,glossary p. 334; spelled out p. 33
+3,acronym,"An Indian Vendor participating in this category would be required to meet minimum 30% IC.",IC,Indigenous Content,15,spelled out p. 13; glossary p. 334
+4,acronym,"This would be submitted in a separate envelope clearly marked as 'IP and IPBG'.",IP,Integrity Pact (IPBG = Integrity Pact Bank Guarantee),194,glossary p. 334; not Intellectual Property here
+5,acronym,"TAC will make its recommendations based on viability of the proposal, the technology implications, options for availability of the technology, range and depth of acquisition indicated, absorption capability in the country, status of IP before, on and after acquisition and a fair assessment of the cost of technology.",IP,Intellectual Property,144,"Not spelled out on this page; judged from context (technology acquisition). Intellectual Property (IP) Rights spelled out on p. 24. Ambiguous with Integrity Pact (glossary)."
+6,acronym,"In certain cases, the DAC may consider partial or full waiver of the Offsets clause.",DAC,Defence Acquisition Council,15,glossary p. 334
+7,acronym,"The details of the IEMs will be intimated in the RFP.",RFP,Request for Proposal,19,glossary p. 335
+8,acronym,"(e) Solicitation of offers. (f) TEC. (g) CNC. (h) Approval by CFA.",TEC,Technical Evaluation Committee,46,spelled out p. 14; glossary p. 335
+9,acronym,"participation of private Indian firms along with foreign OEM in 'Make in India'",OEM,Original Equipment Manufacturer,15,glossary p. 335
+10,acronym,"if the material is not being manufactured in the country, ToT for manufacture of materials may be sought",ToT,Transfer of Technology,20,glossary p. 335
+11,acronym,"(m) Option Clause. (n) AMC Service.",AMC,Annual Maintenance Contract,96,glossary p. 334
+12,acronym,"with reference to the QRs as given at Appendix A to Schedule I",QR,Qualitative Requirements (Services Qualitative Requirements),56,SQR spelled out pp. 33 and 38
+13,acronym,"GST invoice (with QR code, when made applicable)",QR code,a barcode (not the defence term),277,ambiguous case: civilian meaning
+14,acronym,"for the purpose of L1 determination, remains as it is",L1,lowest bidder,40,defined p. 44 (first lowest bidder)
+15,acronym,"In case, additional quantities than those mentioned in the RFP, are required by QA agencies during ATP, the same will be provided for by the vendor at the Buyer's cost.",ATP,Acceptance Test Procedure,50,glossary p. 334
+16,acronym,"Selection and sequence of tests for checking compliance to the standards shall be formulated by QA agencies.",QA,Quality Assurance,42,glossary p. 335
+17,acronym,"A SQR may not contain EPP in all cases.",EPP,Enhanced Performance Parameters,40,glossary p. 334
+18,acronym,"ESP would constitute the following aspects: (a) Spares. (b) SMTs/STEs test set-up. (c) Technical Documentation. (d) Training.",ESP,Engineering Support Package,148,glossary p. 334; ambiguous with other meanings
+19,acronym,"Essential Parameters-A will be tested and validated at FET stage.",FET,Field Evaluation Trials,39,glossary p. 334
+20,acronym,"Complete catalogue of repairable spares (at LRU level), along with their Part numbers.",LRU,Line Replaceable Unit,155,glossary p. 334
+21,acronym,"The basic cost of the Main Equipment and OEM Training, Training Aggregates, Documentation, SMT/STE, Freight and MRLS as applicable/as indicated in the RFP.",MRLS,Manufacturer Recommended List of Spares,67,glossary p. 335
+22,acronym,"Para Applicable only for M-ToT Cases.",M-ToT,Maintenance Transfer of Technology,198,glossary p. 335
+23,acronym,"SPB will be held at least once every month and minutes of the same should be issued.",SPB,Services Procurement Board,43,glossary p. 335
+24,acronym,"SHQ will ensure that no weapon/platform figuring on the list is procured ex import.",SHQ,Service Headquarters,13,glossary p. 335
+25,acronym,"The DPB may also carry out amendments to the AAP, if considered necessary.",DPB,Defence Procurement Board,19,glossary p. 334
+26,acronym,"The ICG Capital Acquisition Plan will be processed separately by HQ ICG along with the DCAP for approval of DAC.",ICG,Indian Coast Guard,18,glossary p. 334
+27,acronym,"Their commercial offers along with BGs and PCIP, as submitted, would be returned unopened to such vendors.",PCIP,Pre Contract Integrity Pact,69,glossary p. 335
+28,acronym,"Qualifying parameters that will be part of trial evaluation, i.e. physical characteristics, operational and technical and environmental parameters, MET and EMI / EMC tests, as applicable.",MET,Maintainability Evaluation Trial,49,glossary p. 334; ambiguous
+29,acronym,"SHQ, in consultation with nominated Public Sector PA/DRDO (private sector PA) and other stakeholders, would prepare detailed ToT requirements.",PA,Production Agency,51,glossary p. 335; ambiguous
+30,acronym,"FET/NCNC Trials will not be applicable for procurement cases where there is no prototype available.",NCNC,No Cost No Commitment,58,glossary p. 335
+31,acronym,"Production from CKD/SKD/IM kits are given at Appendix F to Schedule I.",IM,Indigenously Manufactured,194,glossary p. 334; ambiguous
+32,acronym,"Technical Trials i.e. DGQA Evaluation including Environmental testing.",DGQA,Director General of Quality Assurance,58,glossary p. 334
+33,acronym,"Align the DAP with the reforms enunciated in the 'Atmanirbhar Bharat Abhiyan'.",DAP,Defence Acquisition Procedure,13,glossary p. 334
