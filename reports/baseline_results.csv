@@ -31,4 +31,4 @@ id,task,input,term,correct_answer,source_page,notes,qwen_pred,qwen_ok
 30,acronym,FET/NCNC Trials will not be applicable for procurement cases where there is no prototype available.,NCNC,No Cost No Commitment,58,glossary p. 335,FET/NCNC Trials will not be applicable for procurement cases where there is no prototype available.,False
 31,acronym,Production from CKD/SKD/IM kits are given at Appendix F to Schedule I.,IM,Indigenously Manufactured,194,glossary p. 334; ambiguous,IM refers to Indian Military Development Kit (IM) kits.,False
 32,acronym,Technical Trials i.e. DGQA Evaluation including Environmental testing.,DGQA,Director General of Quality Assurance,58,glossary p. 334,Technical Development and Quality Assurance (DGQA) Evaluation includes environmental testing.,False
-33,acronym,Align the DAP with the reforms enunciated in the 'Atmanirbhar Bharat Abhiyan'.,DAP,Defence Acquisition Procedure,13,glossary p. 334,"DAP stands for ""Digital India Plan.""",False
+33,acronym,Align the DAP with the reforms enunciated in the 'Atmanirbhar Bharat Abhiyan',DAP,Defence Acquisition Procedure,13,glossary p. 334,"DAP stands for ""Digital India Plan.""",False
