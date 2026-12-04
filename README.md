@@ -1,8 +1,7 @@
 # defence-slm-assistant
 
-Work in progress: an offline small language model for Indian defence
-procurement documents. Tasks: acronym expansion and fact-safe
-summarisation, with the hallucination rate measured honestly.
+Status: The acronym test set (33 items) and three baselines are in place. LoRA fine-tune v1 is done (scoring 26/33 compared to the base model's 5/33). It still struggles with QR, L1, and IP cases. 
 
-Status: acronym test set (33 items), three baselines started, LoRA fine-tune v1 done
-(26/33 vs 5/33 base). Weak on QR, L1 and IP. Next: improve hard cases and write report.
+I also just finished building the local demo for acronym expansion and summarisation. I tested it on my laptop, and it runs completely offline (tested with Wi-Fi turned off). 
+
+Next up: I'll work on improving those hard cases, run more tests on the summariser, and start writing the final report.
