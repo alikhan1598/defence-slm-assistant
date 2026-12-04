@@ -1,7 +1,7 @@
 # Model Card: Defence-SLM Assistant (LoRA v1)
 
 ## Model Details
-- **Base Model:** demo.py
+- **Base Model:** Qwen/Qwen2.5-0.5B-Instruct
 - **Model Type:** Parameter-Efficient Fine-Tuning (PEFT) using LoRA (Low-Rank Adaptation).
 - **Task:** Domain-specific acronym expansion and fact-safe summarisation for Indian Defence Acquisition Procedure (DAP) documents.
 - **Language:** English.
